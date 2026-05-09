@@ -1,0 +1,10 @@
+{
+  "name": "تطبيق الهولوغرام 3D",
+  "short_name": "هولوغرام 3D",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#4338ca",
+  "dir": "rtl",
+  "lang": "ar"
+}
